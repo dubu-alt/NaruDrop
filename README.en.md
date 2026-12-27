@@ -11,6 +11,15 @@ Preview photos and videos as thumbnails, then check which files are backed up be
 
 [Website](https://dubu-alt.github.io/NaruDrop/en/) · [Download for Mac](https://github.com/dubu-alt/NaruDrop/releases/latest) · [Installation](#install)
 
+> [!IMPORTANT]
+> **First-time setup**
+>
+> - **Mac** — If macOS can’t verify the developer on first launch, go to **System Settings → Privacy & Security → Open Anyway** only if you trust the official download.
+> - **USB cable** — On your Galaxy or other Android phone, go to **Settings → Developer options** and turn on **USB debugging**.
+> - **Wi-Fi** — For QR or pairing codes, turn on **Wireless debugging** in **Settings → Developer options**. Connect your phone (Android 11 or later) and Mac to the same Wi-Fi network.
+>
+> Can’t find Developer options? On a Galaxy phone, open **Settings → About phone → Software information** and tap **Build number** seven times. [View setup guide](#install)
+
 <p align="center"><a href="https://dubu-alt.github.io/NaruDrop/en/assets/demo.mp4?v=1.8.5"><img src="docs/media/narudrop-demo-en.gif" alt="NaruDrop demo with sample photos. Drag three photos from the phone to an external SSD, then check the backup." width="840"></a></p>
 <p align="center"><sub>NaruDrop v1.8.5 · <a href="https://dubu-alt.github.io/NaruDrop/en/assets/demo.mp4?v=1.8.5">Watch the MP4</a> (20 seconds, silent)<br>Drag three photos to the external SSD in the Mac panel. Open <strong>Photos → Check Backup</strong> to see which files match.</sub></p>
 
@@ -83,12 +92,10 @@ NaruDrop talks to the phone through Google's `adb`. **You don't need to install 
 > If you install from the DMG by hand, delete the old `LimoDrop.app`.
 
 1. Download `NaruDrop-<version>.dmg` from [Releases](../../releases), open it, and drag `NaruDrop` onto `Applications`.
-2. The app isn't notarized by Apple, so macOS blocks the first launch.
-   Click "Open Anyway" in **System Settings → Privacy & Security**, or run this once in Terminal:
-
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/NaruDrop.app
-   ```
+2. Open NaruDrop from Applications. NaruDrop isn’t notarized by Apple, so macOS may warn that it can’t verify the developer.
+3. If you see that warning and trust the official download, dismiss it and go to **System Settings → Privacy & Security**.
+   Scroll down, click **Open Anyway** next to NaruDrop, then click **Open**.
+   Stop if macOS reports malware or a damaged app. [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445)
 
 **Updates (automatic from v1.7.0)**: NaruDrop checks for a new version at launch and once a day. When there is one it
 asks **Update / Later / What's New**; Update downloads it, replaces the app and opens it again. While waiting in the menu
@@ -101,16 +108,19 @@ With no phone connected, the NaruDrop window shows a **getting-started guide** t
 Each step ticks itself off, and it tells you when the phone is waiting for you to tap Allow. Open it again any time with
 **Help → Getting Started**.
 
-1. Turn on Developer options on the phone. On Samsung: **Settings → About phone → Software information**, then tap
-   **Build number** seven times.
-2. Turn on **Settings → Developer options → USB debugging**.
-3. Connect the phone to the Mac with a USB cable. The phone asks "Allow USB debugging?";
-   tick **Always allow from this computer** and tap **Allow**.
-4. Open NaruDrop: the phone's name appears under **Device** at the top left.
+If **Developer options** is hidden, tap **Build number** seven times. On a Galaxy phone, look under **Settings → About phone → Software information**. On other Android phones, search Settings for **Build number**.
+
+For a **USB cable**, follow the steps below. To pair without a cable, skip to [Connect wirelessly](#4-connect-wirelessly-optional).
+
+1. On your phone, open **Settings → Developer options** and turn on **USB debugging**.
+2. Connect your phone to the Mac with a USB data cable and unlock the phone.
+3. When your phone asks **Allow USB debugging?**, tap **Allow** only if you trust the connected Mac.
+4. Your phone appears under **Device** at the top left of NaruDrop.
 
 ### 4. Connect wirelessly (optional)
 
-The phone and the Mac must be on the **same Wi-Fi**. Click **Device → Connect Wirelessly…** at the top left and pick a way:
+Connect the phone and Mac to the **same Wi-Fi network**. For QR or pairing codes on Android 11 or later, first turn on **Wireless debugging** in **Settings → Developer options**.
+In NaruDrop, click **Device → Connect Wirelessly…** at the top left and choose a method.
 
 - **QR code (easiest, Android 11+)**: on the phone, tap **Settings → Developer options → Wireless debugging → Pair device
   with QR code** and scan the code NaruDrop shows. Pairing and connecting happen in one go.
@@ -226,7 +236,7 @@ menu bar icon decides what happens:
 
 - macOS 14 or later, on **both Apple silicon and Intel Macs** (universal app)
   - Multi-item drag needs macOS 26 or later; older versions drag one item at a time.
-- **USB debugging** turned on on the phone (see [Connect the phone](#3-connect-the-phone-once))
+- Enable **USB debugging** for a [USB connection](#3-connect-the-phone-once) or **Wireless debugging** for [wireless pairing](#4-connect-wirelessly-optional) (Android 11 or later, same Wi-Fi network).
 - `adb`: NaruDrop uses yours or downloads Google's itself (see [adb](#1-adb-installed-for-you))
 
 ## Language

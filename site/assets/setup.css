@@ -1,0 +1,76 @@
+/* Shared by the Korean and English download pages. */
+.setup {
+  margin-top: var(--s10);
+  padding: var(--s5) var(--s7) var(--s6);
+  background: var(--tint-green);
+  border: 1px solid var(--tint-green-strong);
+  border-radius: 18px;
+}
+.setup-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  margin-bottom: var(--s4);
+}
+.setup-heading h2 {font-size: 21px}
+.setup-link, .acc-panel a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.setup-link {display: inline-block; font-size: 15px; padding-block: var(--s2)}
+.setup dl {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: var(--s6);
+}
+.setup dl > div + div {
+  border-left: 1px solid var(--tint-green-strong);
+  padding-left: var(--s6);
+}
+.setup dt {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font: 600 17px/1.4 var(--f-head);
+}
+.setup svg {width: 21px; height: 21px; color: var(--accent); flex: none}
+.setup dd {margin-top: var(--s2); font-size: 15px; line-height: 1.55; color: var(--sub)}
+.setup strong, .step b {color: var(--ink)}
+.setup strong {white-space: nowrap}
+.setup + .stage {margin-top: var(--s12)}
+#install {padding-top: var(--s16)}
+.step p + p {margin-top: var(--s3)}
+.final .setup-link {margin-top: var(--s4)}
+@media (min-width: 901px) and (max-height: 820px) {
+  .hero {padding-top: var(--s24)}
+  .hero .cta {margin-top: var(--s5)}
+  .setup {margin-top: var(--s6)}
+}
+@media (max-width: 900px) {
+  /* Keep the setup instructions close to the download on smaller screens. */
+  .hero {padding-top: var(--s20)}
+  .hero-top {grid-template-columns: auto minmax(0, 1fr); gap: 0 var(--s4)}
+  .hero-top > div {display: contents}
+  .hero-icon {width: min(17vw, 100px)}
+  .hero h1.mark {font-size: min(14vw, 96px)}
+  .hero :is(.tag, .cta, .meta) {grid-column: 1 / -1; margin-top: var(--s4)}
+  .hero .hair {display: none}
+  .hero .cta {gap: var(--s2)}
+  .setup {margin-top: var(--s5); padding: var(--s4) var(--s5)}
+  .setup dl {grid-template-columns: 1fr; gap: var(--s3)}
+  .setup dl > div + div {padding: var(--s3) 0 0; border: 0; border-top: 1px solid var(--tint-green-strong)}
+  .setup-heading {margin-bottom: var(--s3)}
+  .setup-heading h2 {font-size: 19px}
+  .setup dt {font-size: 16px}
+  .setup dd {margin: var(--s1) 0 0 29px}
+}
+@media (max-width: 420px) {
+  .setup {padding: var(--s4)}
+  .setup-heading {gap: 0 var(--s2)}
+  .setup-heading h2 {font-size: 17px}
+  .setup-link {font-size: 14px}
+}

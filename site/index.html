@@ -90,7 +90,6 @@
   [hidden]{display:none!important}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .wrap{max-width:1180px;margin:0 auto;padding-inline:max(var(--s8),env(safe-area-inset-left)) max(var(--s8),env(safe-area-inset-right))}
-  pre code{font-family:inherit}
   abbr[title]{text-decoration:none}
   .label{font-size:13px;color:var(--mute)}
   .hair{height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
@@ -188,8 +187,6 @@
   .step .n{font-family:var(--f-plate);font-weight:300;font-size:48px;line-height:1;color:var(--mute)}
   .step h3{font-family:var(--f-head);font-weight:var(--w-head);letter-spacing:var(--ls-head);font-size:19px;line-height:1.35;margin:var(--s5) 0 var(--s3)}
   .step p{color:var(--mute);font-size:15.5px;line-height:1.7}
-  pre{margin-top:var(--s4);padding:var(--s4);border-radius:10px;background:var(--lacquer-well);font-size:12px;color:var(--accent);
-      overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-family:var(--f-mono);max-width:100%}
 
   /* report */
   #report{padding:var(--s28) 0 var(--s12)}
@@ -200,7 +197,6 @@
   .report-list li::before{content:counter(r);font-family:var(--f-plate);color:var(--accent);min-width:1ch}
   .report-act{display:flex;flex-wrap:wrap;gap:var(--s4);align-items:center;padding-top:var(--s8)}
   .report-act .label{flex-basis:100%;line-height:1.6;margin-top:var(--s2)}
-  .step .code-hint{margin-top:var(--s4);line-height:1.6}
   .cell .txt a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 
   /* final */
@@ -366,13 +362,6 @@
   .lb button{min-width:44px;padding-inline:var(--s4);min-height:44px;border-radius:999px;border:1px solid var(--line-strong);background:var(--lacquer-1);color:var(--ink);cursor:pointer;font-size:15px}
   .lb button:hover{background:var(--lacquer-2)}
 
-  /* ui-pattern-atlas: copy button */
-  .codebox{display:flex;align-items:stretch;margin-top:var(--s4);border-radius:10px;background:var(--lacquer-well);overflow:hidden}
-  .codebox pre{margin:0;flex:1;min-width:0;border-radius:0;background:none}
-  .copy{flex:none;min-width:72px;border:0;border-left:1px solid var(--line);background:none;color:var(--sub);font:500 13px var(--f-kr);cursor:pointer;transition:color .2s,background-color .2s}
-  .copy:hover{background:var(--hover-fill);color:var(--ink)}
-  .copy[data-done]{color:var(--accent)}
-
   /* ui-pattern-atlas: tabs */
   .sub-h{font-family:var(--f-head);font-weight:var(--w-head);letter-spacing:var(--ls-head);font-size:24px;line-height:1.3;margin:var(--s24) 0 var(--s6)}
   .tablist{display:flex;gap:var(--s1);border-bottom:1px solid var(--line);overflow-x:auto}
@@ -444,6 +433,7 @@
     *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   }
 </style>
+<link rel="stylesheet" href="assets/setup.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -476,6 +466,27 @@
         </ul>
       </div>
     </div>
+
+    <aside class="setup" aria-labelledby="setup-title">
+      <div class="setup-heading">
+        <h2 id="setup-title">처음 사용하기</h2>
+        <a class="setup-link" href="#install">설정 방법 보기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <dl>
+        <div>
+          <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg>Mac에서 처음 열 때</dt>
+          <dd>개발자 확인 경고가 뜨면 출처를 신뢰할 때만 <b>시스템 설정 → 개인정보 보호 및 보안</b>에서 <strong>그래도 열기</strong>를 누르세요.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18V3m-3 3 3-3 3 3M6 10v2l6 4 6-4V9"/><circle cx="12" cy="20" r="2"/><circle cx="6" cy="9" r="1.5"/><rect x="16.5" y="6" width="3" height="3"/></svg>USB 케이블 연결</dt>
+          <dd>갤럭시 등 Android 폰의 <b>설정 → 개발자 옵션</b>에서 <strong>USB 디버깅</strong>을 켜세요.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8a16 16 0 0 1 20 0M5.5 12a10.5 10.5 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>Wi-Fi 연결 · Android 11 이상</dt>
+          <dd>폰의 <b>설정 → 개발자 옵션</b>에서 <strong>무선 디버깅</strong>을 켜고 Mac과 같은 Wi-Fi에 연결하세요.</dd>
+        </div>
+      </dl>
+    </aside>
 
     <figure class="stage">
       <div class="window">
@@ -624,13 +635,28 @@
 <section id="install" aria-labelledby="install-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="install-h">처음 한 번만 세 단계면 돼요.</h2>
+      <h2 id="install-h">Mac에서 앱을 열고 폰 연결하기</h2>
       <p>adb는 따로 설치하지 않아도 돼요. 없으면 NaruDrop이 구글 서명이 확인된 공식 platform-tools를 알아서 받아 와요.</p>
     </div>
     <ol class="steps">
-      <li class="step"><div class="n" aria-hidden="true">1</div><h3>DMG 받아서 설치</h3><p>DMG를 받아 Applications로 끌어다 놓아요. 처음 열 때 보안 경고가 뜨면 <b>시스템 설정 → 개인정보 보호 및 보안</b> 탭의 <b>다음에서 다운로드한 응용 프로그램 허용</b>에서 “그래도&nbsp;허용”(또는 “그래도&nbsp;열기”)을 눌러 주세요.</p><p class="label code-hint">그래도 안 열리면 터미널에서 아래 명령어를 한 번 실행해요.</p><div class="codebox"><pre tabindex="0" aria-label="격리 해제 명령어"><code id="cmd-xattr">xattr -dr com.apple.quarantine /Applications/NaruDrop.app</code></pre><button class="copy" type="button" data-copy-from="cmd-xattr" data-label="복사" data-ok="명령어를 복사했어요">복사</button></div></li>
-      <li class="step"><div class="n" aria-hidden="true">2</div><h3>USB 디버깅 켜기</h3><p>개발자 옵션에서 USB 디버깅을 켜요. 순서는 아래 탭에 있어요.</p></li>
-      <li class="step"><div class="n" aria-hidden="true">3</div><h3>꽂고, 끌어다 놓기</h3><p>폰에서 “이 컴퓨터에서 항상 허용”을 누르면 끝이에요.</p></li>
+      <li class="step">
+        <div class="n" aria-hidden="true">1</div>
+        <h3>Mac에서 NaruDrop 열기</h3>
+        <p>DMG를 열고 NaruDrop을 <b>응용 프로그램</b> 폴더로 옮긴 뒤 실행하세요.</p>
+        <p>Apple 공증을 받지 않아 개발자 확인 경고가 뜰 수 있어요. 공식 배포본을 신뢰할 때만 <b>시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기</b>를 누르고 <b>열기</b>로 확인하세요.</p>
+      </li>
+      <li class="step">
+        <div class="n" aria-hidden="true">2</div>
+        <h3>폰에서 개발자 옵션 켜기</h3>
+        <p>갤럭시는 <b>설정 → 휴대전화 정보 → 소프트웨어 정보</b>에서 <b>빌드번호</b>를 7번 누르세요.</p>
+        <p>다른 Android 폰은 설정에서 <b>빌드번호</b>를 검색하세요. 개발자 옵션이 이미 보이면 이 단계는 건너뛰세요.</p>
+      </li>
+      <li class="step">
+        <div class="n" aria-hidden="true">3</div>
+        <h3>연결 방법에 맞는 디버깅 켜기</h3>
+        <p><b>USB 케이블</b>로 연결할 때는 폰의 <b>개발자 옵션 → USB 디버깅</b>을 켜세요.</p>
+        <p><b>Wi-Fi</b>로 QR 코드나 페어링 코드를 쓸 때는 <b>개발자 옵션 → 무선 디버깅</b>을 켜세요. Android 11 이상에서 USB 없이 연결할 수 있어요.</p>
+      </li>
     </ol>
     <h3 class="sub-h">폰을 연결하는 세 가지 방법</h3>
     <div class="tablist" role="tablist" aria-label="연결 방법">
@@ -639,19 +665,31 @@
       <button class="tab" type="button" role="tab" id="t-code" aria-selected="false" aria-controls="p-code" tabindex="-1">페어링 코드</button>
     </div>
     <div class="tabpanel" role="tabpanel" id="p-usb" aria-labelledby="t-usb" tabindex="0">
-      <ol><li>폰에서 <b>설정 → 휴대전화 정보 → 소프트웨어 정보</b>의 빌드번호를 7번 눌러 개발자 옵션을 켜요.</li><li><b>개발자 옵션 → USB 디버깅</b>을 켜요.</li><li>케이블로 Mac에 꽂은 다음 폰에 뜬 창에서 <b>이 컴퓨터에서 항상 허용</b>을 체크한 뒤 허용을 눌러요.</li></ol>
+      <ol>
+        <li>폰의 <b>설정 → 개발자 옵션 → USB 디버깅</b>을 켜세요.</li>
+        <li>데이터 전송용 USB 케이블로 폰과 Mac을 연결하고 폰 잠금을 해제하세요.</li>
+        <li>폰에 USB 디버깅 허용 창이 뜨면 연결한 Mac을 신뢰하는 경우에만 <b>허용</b>을 누르세요.</li>
+      </ol>
       <p>가장 빠른 방법이에요. 큰 동영상은 케이블이 나아요.</p>
     </div>
     <div class="tabpanel" role="tabpanel" id="p-qr" aria-labelledby="t-qr" tabindex="0" hidden>
-      <ol><li>폰과 Mac을 같은 Wi&#8209;Fi에 연결해요. (Android 11 이상)</li><li>NaruDrop에서 <b>기기 → 무선으로 연결…</b>을 눌러요.</li><li>폰의 <b>개발자 옵션 → 무선 디버깅 → QR 코드로 기기 페어링</b>으로 화면의 QR을 스캔하면 끝이에요.</li></ol>
-      <p>USB로 한 번 연결해 둔 폰이라면 <b>Wi&#8209;Fi로 전환</b>만 눌러도 돼요. 케이블을 뽑으면 Wi&#8209;Fi로 이어서 연결해요.</p>
+      <ol>
+        <li>Android 11 이상인 폰과 Mac을 같은 Wi-Fi에 연결하세요. 폰의 <b>설정 → 개발자 옵션 → 무선 디버깅</b>을 켜세요.</li>
+        <li>NaruDrop에서 <b>기기 → 무선으로 연결… → QR 코드</b>를 선택하세요.</li>
+        <li>폰의 <b>무선 디버깅 → QR 코드로 기기 페어링</b>을 누르고 Mac에 표시된 QR 코드를 스캔하세요.</li>
+      </ol>
+      <p>이미 USB로 연결한 폰은 <b>무선으로 연결… → USB 케이블</b>에서 <b>Wi-Fi로 전환</b>을 누른 뒤 케이블을 뽑아도 돼요.</p>
     </div>
     <div class="tabpanel" role="tabpanel" id="p-code" aria-labelledby="t-code" tabindex="0" hidden>
-      <ol><li>폰에서 <b>무선 디버깅 → 페어링 코드로 기기 페어링</b>을 눌러요.</li><li>NaruDrop에 IP 주소와 포트가 자동으로 채워지면 폰에 보이는 6자리 코드를 넣고 <b>페어링</b>을 눌러요.</li><li>페어링은 한 번이면 돼요. 다음부터는 무선 디버깅만 켜면 자동으로 연결돼요.</li></ol>
+      <ol>
+        <li>Android 11 이상인 폰과 Mac을 같은 Wi-Fi에 연결하세요. 폰의 <b>설정 → 개발자 옵션 → 무선 디버깅</b>을 켜세요.</li>
+        <li>NaruDrop에서 <b>기기 → 무선으로 연결… → 페어링 코드</b>를 선택하고, 폰에서는 <b>페어링 코드로 기기 페어링</b>을 누르세요.</li>
+        <li>폰에 보이는 6자리 코드를 NaruDrop에 입력하고 <b>페어링</b>을 누르세요. IP 주소와 포트가 자동으로 채워지지 않으면 폰에 표시된 값을 입력하세요.</li>
+      </ol>
       <p>QR 스캔이 어려울 때 쓰는 방법이에요.</p>
     </div>
 
-    <h3 class="sub-h">폰이 안 보일 때</h3>
+    <h3 class="sub-h">설치와 연결 문제 해결</h3>
     <div class="acc">
       <h4><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a1" id="ab1">폰에서 허용을 눌렀는데도 연결이 안 돼요<span class="chev" aria-hidden="true"></span></button></h4>
       <section class="acc-panel" id="a1" aria-labelledby="ab1" hidden>터미널에서 <code>adb devices</code>를 실행했을 때 <code>unauthorized</code>로 나오면 폰의 허용 창에서 허용을 다시 누르세요. 그래도 그대로면 <code>adb reconnect</code>를 실행하거나 케이블을 다시 꽂으면 돼요.</section>
@@ -660,7 +698,7 @@
       <h4><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a3" id="ab3">기기 목록이 비어 있어요<span class="chev" aria-hidden="true"></span></button></h4>
       <section class="acc-panel" id="a3" aria-labelledby="ab3" hidden>충전 전용 케이블이 아닌지, 폰 잠금이 풀려 있는지 확인하세요. 자기 adb를 따로 쓰는 다른 폰 관리 앱이 함께 켜져 있으면 연결을 서로 가져가려 할 수 있으니 하나만 켜 두세요.</section>
       <h4><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a4" id="ab4">macOS가 앱을 열지 못하게 막아요<span class="chev" aria-hidden="true"></span></button></h4>
-      <section class="acc-panel" id="a4" aria-labelledby="ab4" hidden>아직 Apple 공증을 받지 않은 앱이라 처음 한 번은 막혀요. 경고 창을 닫고 <b>시스템 설정 → 개인정보 보호 및 보안</b> 탭을 열어 아래쪽 <b>다음에서 다운로드한 응용 프로그램 허용</b> 항목을 보세요. NaruDrop이 차단됐다는 문구 옆의 “그래도&nbsp;허용”(macOS 버전에 따라 “그래도&nbsp;열기”)을 누르고 암호나 Touch ID로 확인한 뒤 앱을 다시 열면 돼요. 이 항목이 안 보이면 위 설치 단계의 명령어를 터미널에서 한 번 실행하세요.</section>
+      <section class="acc-panel" id="a4" aria-labelledby="ab4" hidden>먼저 응용 프로그램 폴더에서 NaruDrop을 한 번 실행하고 경고 창을 닫으세요. 출처를 신뢰하고 개발자 확인 경고만 뜬 경우 <b>시스템 설정 → 개인정보 보호 및 보안</b> 아래쪽에서 NaruDrop 옆의 <b>그래도 열기</b>를 누르세요. 악성 소프트웨어나 앱 손상 경고가 뜨면 열지 마세요. <a href="https://support.apple.com/ko-kr/102445">Apple의 앱 보안 안내</a></section>
       <h4><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a5" id="ab5">무선 연결이 풀렸어요<span class="chev" aria-hidden="true"></span></button></h4>
       <section class="acc-panel" id="a5" aria-labelledby="ab5" hidden>폰을 다시 시작하면 무선 연결이 풀려요. 무선 디버깅으로 연결했다면 폰에서 무선 디버깅을 다시 켜면 저절로 붙어요. Wi&#8209;Fi로 전환해 쓰던 폰이라면 USB로 꽂고 <b>Wi&#8209;Fi로 전환</b>을 다시 누르세요.</section>
     </div>
@@ -701,6 +739,7 @@
       <a class="btn primary dl" href="https://github.com/dubu-alt/NaruDrop/releases/download/v1.8.5/NaruDrop-1.8.5.dmg" download><span class="row1">Mac용 무료 다운로드</span><small>v1.8.5, DMG 파일 6.9MB</small></a>
       <a class="btn ghost" href="https://github.com/dubu-alt/NaruDrop">GitHub에서 소스 보기</a>
     </div>
+    <a class="setup-link" href="#install">설정 방법 보기 <span aria-hidden="true">↑</span></a>
   </div>
 </section>
 </main>
@@ -778,7 +817,7 @@
   // ui-pattern-atlas: copy button (label flips to 복사됨, result announced, failure says so)
   const say = document.getElementById('say');
   document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
-    const text = b.dataset.copy || document.getElementById(b.dataset.copyFrom).textContent.trim();
+    const text = b.dataset.copy;
     const label = b.dataset.label;
     try { await navigator.clipboard.writeText(text); b.textContent = '복사됨'; b.dataset.done = ''; say.textContent = b.dataset.ok || '복사했어요'; }
     catch { b.textContent = '복사 실패'; say.textContent = '복사하지 못했어요. 직접 선택해서 복사해 주세요.'; }
