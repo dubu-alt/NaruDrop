@@ -287,9 +287,12 @@ swift build && .build/debug/NaruDrop --selftest
 Managed automatically with [release-please](https://github.com/googleapis/release-please).
 
 1. Write commit messages as `feat: …` (new feature) or `fix: …` (bug fix).
-2. Pushing to main opens a **release PR** with the next version and `CHANGELOG.md`.
+2. Pushing app changes to `main` opens or updates a **release PR** with the next version and `CHANGELOG.md`.
 3. Merging that PR creates the tag (e.g. `v1.2.0`) and GitHub release, and bumps `version.txt`.
 4. A macOS build runner then builds the universal DMG and attaches it to that release.
+
+The release workflow skips pushes that only change the READMEs, banners and demos (`docs/brand/`, `docs/media/`), website (`site/`), or Pages workflow (`.github/workflows/pages.yml`).
+Website changes still deploy to GitHub Pages. If the same push includes app changes, the release workflow runs too.
 
 | Commit | Version change |
 |---|---|

@@ -272,9 +272,12 @@ swift build && .build/debug/NaruDrop --selftest
 [release-please](https://github.com/googleapis/release-please)로 자동 관리합니다.
 
 1. 커밋 메시지를 `feat: …`(새 기능), `fix: …`(버그 수정) 형식으로 씁니다.
-2. main에 푸시하면 다음 버전과 `CHANGELOG.md`가 담긴 **릴리즈 PR**이 자동으로 열립니다.
+2. 앱 변경을 `main`에 푸시하면 다음 버전과 `CHANGELOG.md`가 담긴 **릴리즈 PR**이 자동으로 열리거나 갱신됩니다.
 3. 그 PR을 병합하면 태그(`v1.2.0` 등)와 GitHub 릴리즈가 만들어지고 `version.txt`가 올라갑니다.
 4. 이어서 macOS 빌드 서버가 유니버설 DMG를 만들어 그 릴리즈에 첨부합니다.
+
+README, 배너·데모 파일(`docs/brand/`, `docs/media/`), 소개 페이지(`site/`) 또는 Pages 배포 설정(`.github/workflows/pages.yml`)만 바뀐 푸시는 릴리즈 작업을 건너뜁니다.
+소개 페이지는 GitHub Pages로 계속 배포됩니다. 같은 푸시에 앱 변경도 있으면 릴리즈 작업도 실행됩니다.
 
 | 커밋 | 버전 변화 |
 |---|---|
