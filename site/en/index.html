@@ -334,7 +334,7 @@
   .hs{position:relative;margin-bottom:var(--s16)}
   .hs > img{display:block;width:100%;height:auto;filter:drop-shadow(0 24px 40px var(--drop))}
   .hs-h{margin-bottom:var(--s6)}
-  .h1{--x:12.6%;--y:12.4%} .h2{--x:27.6%;--y:27%} .h3{--x:86.2%;--y:15.2%} .h4{--x:86%;--y:38%} .h5{--x:14.2%;--y:67.4%}
+  .h1{--x:12.6%;--y:12.4%} .h2{--x:27.2%;--y:27%} .h3{--x:83.8%;--y:15.2%} .h4{--x:86%;--y:38%} .h5{--x:14.2%;--y:67.4%}
   .hot{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%)}
   .hot > button{width:32px;height:32px;border-radius:50%;border:2px solid var(--plate-paper);background:var(--plate-accent);color:var(--plate-accent-ink);font:500 14px/1 var(--f-plate);cursor:pointer;
        display:grid;place-items:center;transition:transform .2s var(--ease),background-color .2s}
@@ -479,8 +479,8 @@
 
     <figure class="stage">
       <div class="window">
-        <video id="demo" muted loop playsinline preload="metadata" poster="../assets/demo-poster.jpg?v=1.8.5" width="1680" height="980"
-               aria-describedby="demo-cap" src="../assets/demo.mp4?v=1.8.5"></video>
+        <video id="demo" muted loop playsinline preload="metadata" poster="assets/demo-poster.jpg?v=1.8.5" width="1680" height="980"
+               aria-describedby="demo-cap" src="assets/demo.mp4?v=1.8.5"></video>
         <button class="vctl" type="button" id="vctl" aria-label="Pause demo video" aria-pressed="false">
           <svg id="ico-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
           <svg id="ico-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg>
@@ -490,7 +490,7 @@
         <span data-slop-allow="floating-hero-card" class="chip c1"><b>Galaxy S25</b> connected</span>
         <span data-slop-allow="floating-hero-card" class="chip c2">Send to Mac <b>3 items</b></span>
       </div>
-      <figcaption class="vcap label" id="demo-cap">NaruDrop v1.8.5 · Drag three sample photos to an external SSD, then check the backup. (20 seconds, silent, Korean UI)</figcaption>
+      <figcaption class="vcap label" id="demo-cap">NaruDrop v1.8.5 · Drag three sample photos to an external SSD, then check the backup. (20 seconds, silent)</figcaption>
     </figure>
   </div>
 </header>
@@ -524,7 +524,7 @@
   <div class="wrap">
     <h2 id="shots-h" class="sub-h hs-h">Tap around the screen</h2>
     <div class="hs">
-      <img src="../assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="NaruDrop grid view (Korean UI): connected phones and Mac folders on the left, phone photo thumbnails in the middle, a Mac folder panel on the right">
+      <img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="NaruDrop grid view with a connected phone on the left, photo thumbnails in the middle and an external SSD on the right">
       <div data-slop-allow="floating-hero-card" class="hot edge-l h1"><button type="button" aria-expanded="false" aria-controls="tip1" aria-label="About connected phones">1</button><div data-slop-allow="floating-hero-card" class="tip" id="tip1" role="note" hidden><b>Connected phones</b>Phones on USB and on Wi&#8209;Fi show up together. A phone you’ve connected once is remembered.</div></div>
       <div data-slop-allow="floating-hero-card" class="hot h2"><button type="button" aria-expanded="false" aria-controls="tip2" aria-label="About thumbnails">2</button><div data-slop-allow="floating-hero-card" class="tip" id="tip2" role="note" hidden><b>Thumbnails right away</b>Photos are scaled down from the original, and videos use the phone’s own thumbnails. A thumbnail is fetched only once.</div></div>
       <div data-slop-allow="floating-hero-card" class="hot edge-r h3"><button type="button" aria-expanded="false" aria-controls="tip3" aria-label="About the Photos menu">3</button><div data-slop-allow="floating-hero-card" class="tip" id="tip3" role="note" hidden><b>Photos menu</b>Import only the new photos from your phone, or check by content (checksum) whether they’re already in this folder.</div></div>
@@ -539,14 +539,14 @@
       </ol>
     </div>
     <div class="shots">
-      <span class="label">Enlarge screenshots (Korean UI; the app is in English on an English Mac)</span>
-      <button class="thumb" type="button" data-lb="0" aria-label="Enlarge grid view screenshot"><img src="../assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
-      <button class="thumb" type="button" data-lb="1" aria-label="Enlarge list view screenshot"><img src="../assets/list-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
-      <button class="thumb" type="button" data-lb="2" aria-label="Enlarge Check Backup screenshot"><img src="../assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
+      <span class="label">Enlarge screenshots</span>
+      <button class="thumb" type="button" data-lb="0" aria-label="Enlarge grid view screenshot"><img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
+      <button class="thumb" type="button" data-lb="1" aria-label="Enlarge list view screenshot"><img src="assets/list-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
+      <button class="thumb" type="button" data-lb="2" aria-label="Enlarge Check Backup screenshot"><img src="assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
     </div>
     <div class="apertures">
       <article class="ap focus">
-        <img src="../assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="Check Backup results (Korean UI) showing the names of the three backed-up photos">
+        <img src="assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="Check Backup results showing the names of the three backed-up photos">
         <div class="cap">
           <h3>Clear only what’s safely backed up</h3>
           <p>Photos you’ve moved to an external drive are compared with the whole phone by checksum, and only exact backups are cleared from the phone.</p>
@@ -707,7 +707,7 @@
 
 <dialog class="lb" id="lb" aria-label="Screenshot viewer">
   <figure>
-    <img src="../assets/grid-light.png?v=1.8.5" width="2400" height="1400" alt="">
+    <img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" alt="">
     <figcaption class="bar"><span id="lb-cap"></span>
       <span class="ctl"><span id="lb-pos" aria-live="polite"></span><button type="button" data-prev aria-label="Previous screenshot">Previous</button><button type="button" data-next aria-label="Next screenshot">Next</button><button type="button" data-close>Close</button></span>
     </figcaption>
@@ -760,9 +760,9 @@
 
   // ui-pattern-atlas: lightbox (native dialog, ←/→, n / total announced, focus returns to the thumbnail)
   const shots = [
-    ['../assets/grid-light.png?v=1.8.5', 'Grid view: phone photo thumbnails with the Mac panel on the right'],
-    ['../assets/list-light.png?v=1.8.5', 'List view: name, size and date alongside thumbnails'],
-    ['../assets/backup-light.png?v=1.8.5', 'Check Backup: finds backed-up files by content, even when renamed']
+    ['assets/grid-light.png?v=1.8.5', 'Grid view: phone photo thumbnails with the Mac panel on the right'],
+    ['assets/list-light.png?v=1.8.5', 'List view: name, size and date alongside thumbnails'],
+    ['assets/backup-light.png?v=1.8.5', 'Check Backup: finds backed-up files by content, even when renamed']
   ];
   const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = document.getElementById('lb-cap'), lbPos = document.getElementById('lb-pos');
   let lbI = 0, lbFrom = null;
