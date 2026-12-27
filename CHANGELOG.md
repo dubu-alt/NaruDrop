@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.8.6](https://github.com/dubu-alt/NaruDrop/compare/v1.8.5...v1.8.6) (2026-12-27)
+
+
+### 문서
+
+* README와 소개 페이지의 영상과 스크린샷을 NaruDrop v1.8.5로 갱신 ([41b58e9](https://github.com/dubu-alt/NaruDrop/commit/41b58e9bec6dff8cbdba0d0151a24809c4a40c3c))
+* 소개 페이지에서 브라우저 언어에 맞춰 한국어와 영어 자동 선택 ([f7cfc3d](https://github.com/dubu-alt/NaruDrop/commit/f7cfc3d57541c764cbd84134bce90cb080d83e1e))
+* 영문 소개 페이지와 README에 영어 UI 데모와 스크린샷 적용 ([cd7ba5d](https://github.com/dubu-alt/NaruDrop/commit/cd7ba5d5f3e3ad7be975b73a2ede9a3ef5bae21a))
+* 한국어·영어 홈페이지 다운로드를 NaruDrop v1.8.5로 업데이트 ([d5be811](https://github.com/dubu-alt/NaruDrop/commit/d5be8116b044a50b4d5b194e0a4cf98b8f668210))
+
 ## [1.8.5](https://github.com/dubu-alt/NaruDrop/compare/v1.8.4...v1.8.5) (2026-12-24)
 
 
