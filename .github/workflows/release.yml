@@ -5,6 +5,13 @@ name: 릴리즈
 on:
   push:
     branches: [main]
+    # README·소개 페이지 관련 파일만 바뀌면 건너뛴다. 앱 변경이 섞이면 기존대로 실행한다.
+    paths-ignore:
+      - 'README*.md'
+      - 'docs/brand/**'
+      - 'docs/media/**'
+      - 'site/**'
+      - '.github/workflows/pages.yml'
 
 permissions:
   contents: write
