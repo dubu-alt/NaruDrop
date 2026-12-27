@@ -435,6 +435,7 @@
   }
 </style>
 <link rel="stylesheet" href="../assets/setup.css">
+<link rel="stylesheet" href="../assets/live-activities.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -463,7 +464,7 @@
           <a class="btn ghost" href="https://github.com/dubu-alt/NaruDrop">View source on GitHub</a>
         </div>
         <ul class="meta">
-          <li>macOS&nbsp;14 or later</li><li>Universal: Apple silicon and Intel</li><li>Open source</li><li><a href="https://github.com/dubu-alt/NaruDrop/releases">Past versions and changelog</a></li>
+          <li>macOS&nbsp;14 or later</li><li>Universal: Apple silicon and Intel</li><li>Open source</li><li><a href="#live-activities">Preview Live Activities</a></li><li><a href="https://github.com/dubu-alt/NaruDrop/releases">Past versions and changelog</a></li>
         </ul>
       </div>
     </div>
@@ -571,6 +572,44 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<section id="live-activities" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="live-copy">
+      <span>Live Activities · macOS 27.3 or later</span>
+      <h2 id="live-h">Track transfers in the menu bar</h2>
+      <p>The phone icon shows progress even with the window closed. You’ll also see if a transfer fails or your phone disconnects.</p>
+      <p>Live Activities are on by default. To turn them off, choose <strong>NaruDrop → Live Activities in the Menu Bar</strong>. On macOS 27.2 and earlier, regular notifications report completed transfers and backup checks.</p>
+    </div>
+    <fieldset class="live-preview">
+      <legend class="sr">Choose a Live Activity example</legend>
+      <input class="sr" type="radio" name="activity" id="live-transfer" aria-describedby="caption-transfer" checked>
+      <label for="live-transfer">Transferring</label>
+      <figure>
+        <img src="assets/live-transfer.webp" width="960" height="390" loading="lazy" alt="The menu bar shows 70% with 161 MB of 230 MB transferred">
+        <figcaption id="caption-transfer"><strong>Preview</strong> · The transfer is 70% complete, with 161 MB of 230 MB copied.</figcaption>
+      </figure>
+      <input class="sr" type="radio" name="activity" id="live-sent" aria-describedby="caption-sent">
+      <label for="live-sent">Complete</label>
+      <figure>
+        <img src="assets/live-sent.webp" width="960" height="390" loading="lazy" alt="A green checkmark in the menu bar after transferring 230 MB in 11 seconds">
+        <figcaption id="caption-sent"><strong>Preview</strong> · The checkmark means the transfer is complete. Here, 230 MB took 11 seconds.</figcaption>
+      </figure>
+      <input class="sr" type="radio" name="activity" id="live-media" aria-describedby="caption-media">
+      <label for="live-media">New media</label>
+      <figure>
+        <img src="assets/live-media.webp" width="960" height="390" loading="lazy" alt="The menu bar shows +3 for three new photos or videos on the connected phone">
+        <figcaption id="caption-media"><strong>Preview</strong> · +3 means your phone saved three new photos or videos.</figcaption>
+      </figure>
+      <input class="sr" type="radio" name="activity" id="live-backup" aria-describedby="caption-backup">
+      <label for="live-backup">Backup check</label>
+      <figure>
+        <img src="assets/live-backup.webp" width="960" height="390" loading="lazy" alt="The menu bar shows 340 files backed up and the detail view shows 12 still missing">
+        <figcaption id="caption-backup"><strong>Preview</strong> · 340 files have a verified backup. Another 12 still need one.</figcaption>
+      </figure>
+    </fieldset>
   </div>
 </section>
 

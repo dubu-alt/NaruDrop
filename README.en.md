@@ -9,7 +9,7 @@ Preview photos and videos as thumbnails, then check which files are backed up be
 
 *Naru* means “ferry landing” in Korean. The penguin in the green scarf carries a photo across the water, just as NaruDrop carries your files between devices.
 
-[Website](https://dubu-alt.github.io/NaruDrop/en/) · [Download for Mac](https://github.com/dubu-alt/NaruDrop/releases/latest) · [Installation](#install)
+[Website](https://dubu-alt.github.io/NaruDrop/en/) · [Download for Mac](https://github.com/dubu-alt/NaruDrop/releases/latest) · [Installation](#install) · [Live Activities](#live-activities-in-the-menu-bar)
 
 > [!IMPORTANT]
 > **First-time setup**
@@ -22,6 +22,24 @@ Preview photos and videos as thumbnails, then check which files are backed up be
 
 <p align="center"><a href="https://dubu-alt.github.io/NaruDrop/en/assets/demo.mp4?v=1.8.5"><img src="docs/media/narudrop-demo-en.gif" alt="NaruDrop demo with sample photos. Drag three photos from the phone to an external SSD, then check the backup." width="840"></a></p>
 <p align="center"><sub>NaruDrop v1.8.5 · <a href="https://dubu-alt.github.io/NaruDrop/en/assets/demo.mp4?v=1.8.5">Watch the MP4</a> (20 seconds, silent)<br>Drag three photos to the external SSD in the Mac panel. Open <strong>Photos → Check Backup</strong> to see which files match.</sub></p>
+
+## Live Activities in the menu bar
+
+On **macOS 27.3 or later**, the phone icon shows transfer progress even when the NaruDrop window is closed.
+A checkmark replaces the percentage when the transfer finishes. You can also see how many new photos and videos arrived or how many files have a verified backup.
+
+| Transferring | Complete |
+|---|---|
+| ![The menu bar shows 70% with 161 MB of 230 MB transferred](site/en/assets/live-transfer.webp) | ![A green checkmark in the menu bar after transferring 230 MB in 11 seconds](site/en/assets/live-sent.webp) |
+
+| New media | Backup check |
+|---|---|
+| ![The menu bar shows +3 for three new photos or videos on the connected phone](site/en/assets/live-media.webp) | ![The menu bar shows 340 files backed up and the detail view shows 12 still missing](site/en/assets/live-backup.webp) |
+
+[Explore all four previews on the website](https://dubu-alt.github.io/NaruDrop/en/#live-activities) · These widget previews use sample data.
+
+Live Activities are on by default. To change this, choose **NaruDrop → Live Activities in the Menu Bar** from the menu bar.
+On macOS 27.2 and earlier, completed transfers and backup checks use regular notifications.
 
 ## Screenshots
 
@@ -42,12 +60,9 @@ Preview photos and videos as thumbnails, then check which files are backed up be
 - **Send to Mac**: select and press **Send to Mac**, or drag to Finder (several items at once on macOS 26+).
 - **Send to Phone**: press **Send to Phone**, or drag files and folders from Finder into the window. Click a folder in the path at the top to jump back to it.
 - **Live progress**: a bar under every copy shows how much has moved, the speed and about how long is left
-  (with the window closed, the menu bar icon shows it too, like `16% · 10s`). Stop it with the ✕ next to the bar (⌘.) or
+  (the menu bar also shows progress without Live Activities). Stop it with the ✕ next to the bar (⌘.) or
   **Stop Transfer** in the menu bar menu: the half-copied file is removed, finished ones stay.
-- **Live Activities in the menu bar (macOS 27.3 and later)**: transfer progress, a finished or failed transfer, new photos
-  and videos on the phone, backup check results and a phone that went away show up live in the menu bar. On macOS 27.2
-  and earlier, the finished events come as ordinary notifications. Turn it off with **Live Activities in the Menu Bar**
-  in the menu bar menu.
+- [Live Activities](#live-activities-in-the-menu-bar) also alert you if a transfer fails or your phone disconnects.
 - **Finder's Share menu**: select files in Finder and pick **Share → NaruDrop**, then choose the phone folder. The first
   time, switch it on with **Add to Finder's Share Menu…** in the menu bar menu (System Settings → General → Login Items &
   Extensions → Sharing). Dropping files on the Dock icon does the same.
