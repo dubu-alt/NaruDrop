@@ -11,18 +11,18 @@
 
 [소개 페이지](https://dubu-alt.github.io/NaruDrop/) · [Mac용 다운로드](https://github.com/dubu-alt/NaruDrop/releases/latest) · [설치 방법](#설치)
 
-<p align="center"><img src="docs/media/demo.gif" alt="NaruDrop 실행 영상: 사진을 골라 외장 드라이브로 끌어다 놓고, Quick Look으로 보고, 백업을 확인해 폰에서 정리" width="780"></p>
-<p align="center"><sub>실행 영상 (<a href="docs/media/demo.mp4">MP4로 보기</a>) · 사진 여러 장을 골라 오른쪽 Mac 패널(외장 드라이브)로 끌어다 놓고, 스페이스로 넘겨 보고, 백업 확인으로 백업된 것만 폰 휴지통으로 옮깁니다.<br>영상과 스크린샷에는 이전 앱 이름인 LimoDrop이 표시됩니다.</sub></p>
+<p align="center"><a href="https://dubu-alt.github.io/NaruDrop/assets/demo.mp4?v=1.8.5"><img src="docs/media/narudrop-demo.gif" alt="NaruDrop에서 폰의 예시 사진 세 장을 외장 SSD로 끌어다 놓고 백업을 확인하는 모습" width="840"></a></p>
+<p align="center"><sub>NaruDrop v1.8.5 · <a href="https://dubu-alt.github.io/NaruDrop/assets/demo.mp4?v=1.8.5">MP4로 보기</a> (20초, 소리 없음)<br>폰에서 사진 세 장을 골라 오른쪽 Mac 패널의 외장 SSD로 끌어다 놓습니다. <strong>사진 → 백업 확인</strong>을 열면 내용이 같은 파일을 확인할 수 있습니다.</sub></p>
 
 ## 실행 화면
 
 | 그리드 보기와 Mac 패널 | 리스트 보기 |
 |---|---|
-| ![그리드 보기와 Mac 패널](docs/media/grid-ko.png) | ![리스트 보기](docs/media/list-ko.png) |
+| ![그리드 보기와 Mac 패널](site/assets/grid-light.png) | ![리스트 보기](site/assets/list-light.png) |
 
 | 백업 확인 |
 |---|
-| ![백업 확인: 이름이 달라도 내용이 같으면 백업된 것으로 찾습니다](docs/media/backup-ko.png) |
+| ![백업 확인: 이름이 달라도 내용이 같으면 백업된 것으로 찾습니다](site/assets/backup-light.png) |
 
 ## 기능
 

@@ -139,7 +139,7 @@
 
   /* demo */
   .stage{margin-top:var(--s20);position:relative}
-  .window{position:relative;border-radius:14px;overflow:hidden;background:var(--surface);aspect-ratio:1600/870}
+  .window{position:relative;border-radius:14px;overflow:hidden;background:var(--surface);aspect-ratio:12/7}
   .window video{display:block;width:100%;height:100%;object-fit:cover}
   .vctl{position:absolute;right:var(--s4);bottom:var(--s4);width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);
         background:var(--lacquer-1);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:background-color .2s}
@@ -333,7 +333,7 @@
   .hs{position:relative;margin-bottom:var(--s16)}
   .hs > img{display:block;width:100%;height:auto;filter:drop-shadow(0 24px 40px var(--drop))}
   .hs-h{margin-bottom:var(--s6)}
-  .h1{--x:13.9%;--y:15.8%} .h2{--x:30.2%;--y:29%} .h3{--x:90.4%;--y:12.3%} .h4{--x:85.3%;--y:54.3%} .h5{--x:17.1%;--y:85.3%}
+  .h1{--x:12.6%;--y:12.4%} .h2{--x:27.6%;--y:27%} .h3{--x:86.2%;--y:15.2%} .h4{--x:86%;--y:38%} .h5{--x:14.2%;--y:67.4%}
   .hot{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%)}
   .hot > button{width:32px;height:32px;border-radius:50%;border:2px solid var(--plate-paper);background:var(--plate-accent);color:var(--plate-accent-ink);font:500 14px/1 var(--f-plate);cursor:pointer;
        display:grid;place-items:center;transition:transform .2s var(--ease),background-color .2s}
@@ -478,18 +478,18 @@
 
     <figure class="stage">
       <div class="window">
-        <video id="demo" muted loop playsinline preload="metadata" poster="assets/demo-poster.jpg?v=2" width="1600" height="870"
-               aria-describedby="demo-cap" src="assets/demo.mp4?v=2"></video>
+        <video id="demo" muted loop playsinline preload="metadata" poster="assets/demo-poster.jpg?v=1.8.5" width="1680" height="980"
+               aria-describedby="demo-cap" src="assets/demo.mp4?v=1.8.5"></video>
         <button class="vctl" type="button" id="vctl" aria-label="데모 영상 일시정지" aria-pressed="false">
           <svg id="ico-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
           <svg id="ico-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg>
         </button>
       </div>
       <div class="chips" aria-hidden="true">
-        <span data-slop-allow="floating-hero-card" class="chip c1"><b>SM S931N</b> 연결됨</span>
+        <span data-slop-allow="floating-hero-card" class="chip c1"><b>Galaxy S25</b> 연결됨</span>
         <span data-slop-allow="floating-hero-card" class="chip c2">Mac으로 보내기 <b>3개</b></span>
       </div>
-      <figcaption class="vcap label" id="demo-cap">폰 사진을 격자로 훑어보다가 세 장을 골라 Mac 폴더로 끌어다 놓고 목록 보기로 바꿔 보는 장면 (20초, 소리 없음)<br>영상과 스크린샷에는 이전 앱 이름인 LimoDrop이 표시됩니다.</figcaption>
+      <figcaption class="vcap label" id="demo-cap">NaruDrop v1.8.5에서 예시 사진 세 장을 외장 SSD로 끌어다 놓고 백업을 확인합니다. (20초, 소리 없음)</figcaption>
     </figure>
   </div>
 </header>
@@ -523,7 +523,7 @@
   <div class="wrap">
     <h2 id="shots-h" class="sub-h hs-h">화면 곳곳을 눌러 보세요</h2>
     <div class="hs">
-      <img src="assets/grid-light.png?v=3" width="1876" height="1104" loading="lazy" decoding="async" alt="NaruDrop 그리드 보기: 왼쪽에 연결된 폰과 Mac 폴더 목록, 가운데에 폰 사진 썸네일, 오른쪽에 Mac 폴더 패널이 열린 화면">
+      <img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="NaruDrop 그리드 보기: 왼쪽에 연결된 폰과 Mac 폴더 목록, 가운데에 폰 사진 썸네일, 오른쪽에 Mac 폴더 패널이 열린 화면">
       <div data-slop-allow="floating-hero-card" class="hot edge-l h1"><button type="button" aria-expanded="false" aria-controls="tip1" aria-label="연결된 폰 설명 보기">1</button><div data-slop-allow="floating-hero-card" class="tip" id="tip1" role="note" hidden><b>연결된 폰</b>USB로 꽂은 폰과 Wi&#8209;Fi로 붙은 폰이 함께 보여요. 한 번 연결한 폰은 기억해요.</div></div>
       <div data-slop-allow="floating-hero-card" class="hot h2"><button type="button" aria-expanded="false" aria-controls="tip2" aria-label="썸네일 설명 보기">2</button><div data-slop-allow="floating-hero-card" class="tip" id="tip2" role="note" hidden><b>바로 보이는 썸네일</b>사진은 원본을 줄이고 동영상은 폰의 썸네일을 그대로 보여 줘요. 한 번 만든 썸네일은 다시 받지 않아요.</div></div>
       <div data-slop-allow="floating-hero-card" class="hot edge-r h3"><button type="button" aria-expanded="false" aria-controls="tip3" aria-label="사진 메뉴 설명 보기">3</button><div data-slop-allow="floating-hero-card" class="tip" id="tip3" role="note" hidden><b>사진 메뉴</b>폰에서 새 사진만 가져오거나, 폰 사진이 이 폴더에 똑같이 있는지 내용(체크섬)으로 확인해요.</div></div>
@@ -539,13 +539,13 @@
     </div>
     <div class="shots">
       <span class="label">스크린샷 크게 보기</span>
-      <button class="thumb" type="button" data-lb="0" aria-label="그리드 보기 화면 크게 보기"><img src="assets/grid-light.png?v=3" width="1876" height="1104" loading="lazy" alt=""></button>
-      <button class="thumb" type="button" data-lb="1" aria-label="리스트 보기 화면 크게 보기"><img src="assets/list-light.png?v=3" width="1876" height="1104" loading="lazy" alt=""></button>
-      <button class="thumb" type="button" data-lb="2" aria-label="백업 확인 화면 크게 보기"><img src="assets/backup-light.png?v=3" width="1876" height="1104" loading="lazy" alt=""></button>
+      <button class="thumb" type="button" data-lb="0" aria-label="그리드 보기 화면 크게 보기"><img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
+      <button class="thumb" type="button" data-lb="1" aria-label="리스트 보기 화면 크게 보기"><img src="assets/list-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
+      <button class="thumb" type="button" data-lb="2" aria-label="백업 확인 화면 크게 보기"><img src="assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" alt=""></button>
     </div>
     <div class="apertures">
       <article class="ap focus">
-        <img src="assets/backup-light.png?v=3" width="1876" height="1104" loading="lazy" decoding="async" alt="백업 확인 결과 창: 백업 확인됨, 폰에 남김, 내용이 다름, Mac에 없음으로 나뉜 목록">
+        <img src="assets/backup-light.png?v=1.8.5" width="2400" height="1400" loading="lazy" decoding="async" alt="백업 확인 결과 창에서 백업된 사진 세 장의 파일명을 펼쳐 본 화면">
         <div class="cap">
           <h3>백업된 것만 안전하게 비워요</h3>
           <p>외장하드로 옮긴 사진을 폰 전체와 체크섬으로 비교해서 똑같이 백업된 파일만 폰에서 정리해요.</p>
@@ -706,7 +706,7 @@
 
 <dialog class="lb" id="lb" aria-label="스크린샷 크게 보기">
   <figure>
-    <img src="assets/grid-light.png?v=3" width="1876" height="1104" alt="">
+    <img src="assets/grid-light.png?v=1.8.5" width="2400" height="1400" alt="">
     <figcaption class="bar"><span id="lb-cap"></span>
       <span class="ctl"><span id="lb-pos" aria-live="polite"></span><button type="button" data-prev aria-label="이전 스크린샷">이전</button><button type="button" data-next aria-label="다음 스크린샷">다음</button><button type="button" data-close>닫기</button></span>
     </figcaption>
@@ -732,8 +732,8 @@
     const paused = v.paused;
     b.setAttribute('aria-label', paused ? '데모 영상 재생' : '데모 영상 일시정지');
     b.setAttribute('aria-pressed', String(paused));
-    document.getElementById('ico-pause').hidden = paused;
-    document.getElementById('ico-play').hidden = !paused;
+    document.getElementById('ico-pause').toggleAttribute('hidden', paused);
+    document.getElementById('ico-play').toggleAttribute('hidden', !paused);
   };
   b.addEventListener('click', () => { v.paused ? v.play() : v.pause(); });
   v.addEventListener('play', sync); v.addEventListener('pause', sync);
@@ -759,9 +759,9 @@
 
   // ui-pattern-atlas: lightbox (native dialog, ←/→, n / total announced, focus returns to the thumbnail)
   const shots = [
-    ['assets/grid-light.png?v=3', '그리드 보기: 폰 사진 썸네일과 오른쪽 Mac 패널'],
-    ['assets/list-light.png?v=3', '리스트 보기: 이름, 크기, 날짜를 썸네일과 함께'],
-    ['assets/backup-light.png?v=3', '백업 확인: 이름이 달라도 내용이 같으면 백업된 것으로 찾기']
+    ['assets/grid-light.png?v=1.8.5', '그리드 보기: 폰 사진 썸네일과 오른쪽 Mac 패널'],
+    ['assets/list-light.png?v=1.8.5', '리스트 보기: 이름, 크기, 날짜를 썸네일과 함께'],
+    ['assets/backup-light.png?v=1.8.5', '백업 확인: 이름이 달라도 내용이 같으면 백업된 것으로 찾기']
   ];
   const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = document.getElementById('lb-cap'), lbPos = document.getElementById('lb-pos');
   let lbI = 0, lbFrom = null;

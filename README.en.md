@@ -11,8 +11,8 @@ Preview photos and videos as thumbnails, then check which files are backed up be
 
 [Website](https://dubu-alt.github.io/NaruDrop/en/) · [Download for Mac](https://github.com/dubu-alt/NaruDrop/releases/latest) · [Installation](#install)
 
-<p align="center"><img src="docs/media/demo.gif" alt="NaruDrop demo: drag photos to an external drive, page through them in Quick Look, and clear backed-up ones from the phone" width="780"></p>
-<p align="center"><sub>Demo (<a href="docs/media/demo.mp4">watch as MP4</a>) · Pick several photos and drag them onto the Mac panel (an external drive), page through them with Space, then Check Backup moves only the backed-up ones to the phone's trash.<br>The demo and screenshots show the previous app name, LimoDrop.</sub></p>
+<p align="center"><a href="https://dubu-alt.github.io/NaruDrop/assets/demo.mp4?v=1.8.5"><img src="docs/media/narudrop-demo.gif" alt="NaruDrop demo with sample photos. Drag three photos from the phone to an external SSD, then check the backup." width="840"></a></p>
+<p align="center"><sub>NaruDrop v1.8.5 · <a href="https://dubu-alt.github.io/NaruDrop/assets/demo.mp4?v=1.8.5">Watch the MP4</a> (20 seconds, silent, Korean UI)<br>Drag three photos to the external SSD in the Mac panel. Open <strong>Photos → Check Backup</strong> to see which files match.</sub></p>
 
 ## Screenshots
 
@@ -20,11 +20,11 @@ Shown with the Korean UI (the default). On an English Mac the same screens appea
 
 | Grid view and Mac panel | List view |
 |---|---|
-| ![Grid view and Mac panel](docs/media/grid-ko.png) | ![List view](docs/media/list-ko.png) |
+| ![Grid view and Mac panel](site/assets/grid-light.png) | ![List view](site/assets/list-light.png) |
 
 | Check Backup |
 |---|
-| ![Check Backup: finds backed-up files by content, even renamed](docs/media/backup-ko.png) |
+| ![Check Backup: finds backed-up files by content, even renamed](site/assets/backup-light.png) |
 
 ## Features
 
